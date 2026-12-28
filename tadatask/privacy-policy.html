@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>TadaTask Privacy Policy</title>
+  <style>
+    :root { color-scheme: light dark; --bg:#f7f8fa; --card:#fff; --text:#202124; --muted:#5f6368; --line:#e2e5e9; --accent:#0f766e; }
+    @media (prefers-color-scheme: dark) { :root { --bg:#15171a; --card:#1f2328; --text:#e8eaed; --muted:#aeb4bc; --line:#333941; --accent:#5eead4; } }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--text); font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans SC","Microsoft YaHei",sans-serif; }
+    main { max-width:860px; margin:0 auto; padding:32px 20px 64px; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:28px; box-shadow:0 8px 30px rgba(0,0,0,.05); }
+    h1 { margin:0 0 4px; font-size:2rem; line-height:1.2; }
+    h2 { margin:32px 0 8px; font-size:1.25rem; }
+    h3 { margin:22px 0 6px; font-size:1.05rem; }
+    p, li { color:var(--text); }
+    .meta, .note { color:var(--muted); }
+    a { color:var(--accent); }
+    nav { display:flex; gap:14px; margin:16px 0 0; padding-bottom:20px; border-bottom:1px solid var(--line); }
+    hr { border:0; border-top:1px solid var(--line); margin:36px 0; }
+    ul { padding-left:1.35rem; }
+    footer { margin-top:28px; color:var(--muted); font-size:.92rem; }
+    @media (max-width:600px) { .card { padding:20px; border-radius:14px; } h1 { font-size:1.6rem; } }
+  </style>
+</head>
+<body>
+<main>
+  <div class="card">
+    <h1>TadaTask Privacy Policy</h1>
+    <p class="meta">Effective date: December 28, 2026 · App: TadaTask (com.tadatask.app)</p>
+    <nav><a href="#english">English</a><a href="#chinese">简体中文</a></nav>
+
+    <section id="english">
+      <h2>English</h2>
+      <p>TadaTask is a local-first task manager. We do not operate a developer server for your tasks. This policy explains what information the app handles and how it is used.</p>
+
+      <h3>1. Task data stored on your device</h3>
+      <p>Your tasks, schedules, notes, progress logs, change history, reports, and preferences are stored in the app's private local storage on your device. We do not require an account or login, and we do not receive or upload your task content to our own servers.</p>
+
+      <h3>2. Advertising</h3>
+      <p>TadaTask displays banner ads through Google AdMob. To serve ads, the Google Mobile Ads SDK may automatically collect and share information for advertising, analytics, and fraud prevention. This may include:</p>
+      <ul>
+        <li>IP address, which may be used to estimate the general location of a device;</li>
+        <li>user product interactions, such as app launches, taps, and ad views;</li>
+        <li>diagnostic information, such as crash logs, app launch time, hang rate, and energy usage;</li>
+        <li>device and account identifiers, including the Android advertising ID.</li>
+      </ul>
+      <p>Google processes this information under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. Where required by law, we use Google's User Messaging Platform (UMP) to ask for your consent before ads are requested. You can review or change your advertising choices in the app's <strong>Settings &amp; Privacy → Ad privacy settings</strong> and in your device's ad settings. If you do not consent, you can still use TadaTask, but only ads permitted by your choices are requested.</p>
+
+      <h3>3. Optional AI features</h3>
+      <p>You may optionally enter your own API key to use AI report summaries or the task assistant. The key is encrypted on-device using Android Keystore (AES-256-GCM) and is excluded from app backups. When you explicitly run an AI feature, the relevant task text and prompt are sent directly from your device over HTTPS to the public endpoint you configured, using the key you provided. We do not operate that endpoint and do not receive your task text or key. The selected provider's own privacy policy applies to that request. You can remove the key at any time in Settings.</p>
+
+      <h3>4. Permissions</h3>
+      <ul>
+        <li><strong>Notifications and alarms:</strong> optional, used for task reminders and daily/weekly summaries.</li>
+        <li><strong>Microphone:</strong> optional, used only when you choose voice input for the assistant.</li>
+        <li><strong>Internet and network state:</strong> used for Google AdMob and optional AI requests.</li>
+        <li><strong>Advertising ID:</strong> used by Google AdMob as described above.</li>
+      </ul>
+      <p>TadaTask does not request camera, contacts, precise location, or broad storage access.</p>
+
+      <h3>5. Backups, export, and retention</h3>
+      <p>You can export and import JSON/CSV backups through Android's system file picker. If Android system backup is enabled on your device, some app data such as the task database may be included in your device or Google account backup; the app's API-key and preferences storage is explicitly excluded from backup. You control that system setting in Android. Locally stored data remains on your device until you delete it, empty Trash, erase all data, or uninstall the app.</p>
+
+      <h3>6. Sharing and service providers</h3>
+      <p>We do not sell your task data. Google AdMob and Google Play services process the advertising information described above as independent third parties. If you use the optional AI features, the provider you configure receives the text you submit for that request. We do not share task data with other parties.</p>
+
+      <h3>7. Your choices and rights</h3>
+      <p>You can edit or delete tasks, restore or permanently erase items in Trash, export your data, remove your AI key, erase all local data, and change ad consent choices in the app. You can also reset or delete your Android advertising ID in your device settings. Depending on your location, you may have additional rights under laws such as the GDPR or CCPA; contact us using the developer email shown on the Google Play listing and we will help with requests concerning data we control.</p>
+
+      <h3>8. Children</h3>
+      <p>TadaTask is a general productivity app and is not directed to children under 13. We do not knowingly collect personal information from children under 13.</p>
+
+      <h3>9. Security and international processing</h3>
+      <p>AI and network requests use HTTPS. Your API key is encrypted at rest on your device. Google and the AI provider you choose may process information in countries other than yours, subject to their own safeguards and policies.</p>
+
+      <h3>10. Policy changes</h3>
+      <p>If we add new data practices or third-party services, we will update this page and the effective date before those practices take effect. We encourage you to review this page periodically.</p>
+
+      <h3>11. Contact</h3>
+      <p>For privacy questions, use the developer contact email shown on the TadaTask Google Play listing. Please do not send your AI API key or task content in a support message.</p>
+    </section>
+
+    <hr>
+
+    <section id="chinese">
+      <h2>简体中文</h2>
+      <p>TadaTask 是一款“本地优先”的任务管理应用。我们没有用于存储您任务的开发者服务器。本政策说明应用会处理哪些信息以及如何使用这些信息。</p>
+
+      <h3>1. 保存在您设备上的任务数据</h3>
+      <p>您的任务、时间安排、备注、进度日志、变更历史、报告及偏好设置保存在设备上的应用私有存储中。本应用不要求注册或登录，我们不会收到或上传您的任务内容至我们自己的服务器。</p>
+
+      <h3>2. 广告</h3>
+      <p>TadaTask 通过 Google AdMob 展示横幅广告。为了投放广告、进行统计和防止欺诈，Google Mobile Ads SDK 可能会自动收集并共享以下信息：</p>
+      <ul>
+        <li>IP 地址（可能用于估算设备的大致位置）；</li>
+        <li>用户与应用互动信息，例如应用启动、点击和广告浏览；</li>
+        <li>诊断信息，例如崩溃日志、应用启动时间、卡顿率和能耗；</li>
+        <li>设备和账号标识符，包括 Android 广告 ID。</li>
+      </ul>
+      <p>Google 依据其<a href="https://policies.google.com/privacy">隐私权政策</a>处理这些信息。在法律要求的情况下，应用会通过 Google 的 User Messaging Platform（UMP）征求您的同意后再请求广告。您可以在应用的<strong>“设置与隐私 → 广告隐私设置”</strong>以及设备广告设置中查看或更改广告选择。即使您不同意，也可以继续使用 TadaTask；应用只会请求符合您选择范围的广告。</p>
+
+      <h3>3. 可选的 AI 功能</h3>
+      <p>您可以自行填写 API 密钥，以使用 AI 报告摘要或任务助手。密钥通过 Android Keystore（AES-256-GCM）加密后仅保存在本机，并且不会进入应用备份。当您主动使用 AI 功能时，相关任务文本和提示词会使用您填写的密钥，从您的设备通过 HTTPS 直接发送到您配置的公开接口。我们不运营该接口，也不会收到您的任务文本或密钥。该请求适用您所选服务商的隐私政策。您可以随时在设置中清除密钥。</p>
+
+      <h3>4. 权限</h3>
+      <ul>
+        <li><strong>通知和提醒：</strong>可选，用于任务提醒以及每日/每周摘要。</li>
+        <li><strong>麦克风：</strong>可选，仅在您选择语音输入时使用。</li>
+        <li><strong>网络与网络状态：</strong>用于 Google AdMob 和可选的 AI 请求。</li>
+        <li><strong>广告 ID：</strong>由 Google AdMob 按上述方式使用。</li>
+      </ul>
+      <p>TadaTask 不会申请相机、联系人、精确位置或广泛的存储访问权限。</p>
+
+      <h3>5. 备份、导出与保留期限</h3>
+      <p>您可以通过 Android 系统文件选择器导入/导出 JSON/CSV 备份。如果启用了 Android 系统备份，任务数据库等部分应用数据可能包含在设备或 Google 账号备份中；本应用的 API 密钥及偏好设置存储已明确排除在备份之外。系统备份由您在 Android 设置中控制。本地保存的数据会一直保留在设备上，直到您删除数据、清空回收站、抹除全部数据或卸载应用。</p>
+
+      <h3>6. 共享与服务商</h3>
+      <p>我们不会出售您的任务数据。Google AdMob 和 Google Play 服务作为独立第三方处理上述广告信息。如果您启用可选的 AI 功能，您配置的服务商将收到您为本次请求提交的文本。我们不会把任务数据共享给其他方。</p>
+
+      <h3>7. 您的选择与权利</h3>
+      <p>您可以编辑或删除任务、恢复或永久删除回收站中的项目、导出数据、移除 AI 密钥、抹除全部本地数据，并在应用中更改广告同意选择。您也可以在设备设置中重置或删除 Android 广告 ID。根据您所在地区的法律（例如 GDPR 或 CCPA），您可能享有其他权利；如需就我们控制的数据提出请求，请通过 Google Play 商店页面展示的开发者邮箱联系我们。</p>
+
+      <h3>8. 儿童</h3>
+      <p>TadaTask 是通用生产力应用，不面向 13 岁以下儿童。我们不会在明知的情况下收集 13 岁以下儿童的个人信息。</p>
+
+      <h3>9. 安全与跨境处理</h3>
+      <p>AI 和网络请求使用 HTTPS，您的 API 密钥在设备上加密保存。Google 以及您选择的 AI 服务商可能在您所在国家/地区以外处理信息，并适用其各自的保护措施与政策。</p>
+
+      <h3>10. 政策更新</h3>
+      <p>如果我们增加新的数据处理方式或第三方服务，将在相关做法生效前更新本页面和生效日期。建议您定期查看本政策。</p>
+
+      <h3>11. 联系方式</h3>
+      <p>如对隐私有疑问，请使用 TadaTask Google Play 商店页面展示的开发者联系邮箱。请勿在支持消息中发送您的 AI API 密钥或任务内容。</p>
+    </section>
+
+    <footer>
+      <p>TadaTask · Android app · Privacy policy for Google Play</p>
+    </footer>
+  </div>
+</main>
+</body>
+</html>
