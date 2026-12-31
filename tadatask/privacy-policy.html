@@ -29,7 +29,7 @@
 <main>
   <div class="card">
     <h1>TadaTask Privacy Policy</h1>
-    <p class="meta">Effective date: December 30, 2026 · App: TadaTask (com.tadatask.app)</p>
+    <p class="meta">Effective date: December 31, 2026 · App: TadaTask (com.tadatask.app)</p>
     <nav><a href="#english">English</a><a href="#chinese">简体中文</a></nav>
 
     <section id="english">
@@ -50,12 +50,13 @@
       <p>Google processes this information under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. Where required by law, we use Google's User Messaging Platform (UMP) to ask for your consent before ads are requested. You can review or change your advertising choices in the app's <strong>Settings &amp; Privacy → Ad privacy settings</strong> and in your device's ad settings. If you do not consent, you can still use TadaTask, but only ads permitted by your choices are requested.</p>
 
       <h3>3. Optional AI features</h3>
-      <p>You may optionally enter your own API key to use AI report summaries or the task assistant. The key is encrypted on-device using Android Keystore (AES-256-GCM) and is excluded from app backups. When you explicitly run an AI feature, the relevant task text, prompt, task context and, when using the assistant, recent conversation history are sent directly from your device over HTTPS to the public endpoint you configured, using the key you provided. We do not operate that endpoint and do not receive your task text, prompts, conversation history or key. The selected provider's own privacy policy applies to that request. You can remove the key at any time in Settings.</p>
+      <p>You may optionally enter your own API key to use AI report summaries, the task assistant, or AI schedule recognition. The key is encrypted on-device using Android Keystore (AES-256-GCM) and is excluded from app backups. When you explicitly run an AI feature, the relevant task text, schedule text, prompt, task context and, when using the assistant, recent conversation history are sent directly from your device over HTTPS to the public endpoint you configured, using the key you provided. If you choose a camera photo or gallery image for AI schedule recognition, that image is read into memory and sent to your configured provider for recognition; TadaTask does not save the image. The app asks you to confirm image transfer the first time. We do not operate that endpoint and do not receive your task text, schedule content, images, prompts, conversation history or key. The selected provider's own privacy policy applies to that request. You can remove the key at any time in Settings.</p>
 
       <h3>4. Permissions</h3>
       <ul>
         <li><strong>Notifications and alarms:</strong> optional, used for task reminders and daily/weekly summaries.</li>
         <li><strong>Microphone:</strong> optional, used only when you choose voice input for the assistant. Voice input is handled by your device's system speech-recognition service; depending on the device and service provider, audio may be processed on-device or sent to that service. TadaTask receives only the transcribed text and does not store raw audio.</li>
+        <li><strong>Photos and images:</strong> optional, used only when you choose the system camera or photo picker for AI schedule recognition. TadaTask does not request camera or broad storage permission; selected images are processed in memory and sent to your configured AI provider, not saved by TadaTask.</li>
         <li><strong>Internet and network state:</strong> used for Google AdMob and optional AI requests.</li>
         <li><strong>Advertising ID:</strong> used by Google AdMob as described above.</li>
       </ul>
@@ -65,7 +66,7 @@
       <p>You can export and import JSON/CSV backups through Android's system file picker. If Android system backup is enabled on your device, some app data such as the task and assistant databases and AI report logs may be included in your device or Google account backup; the app's API-key and preferences storage is explicitly excluded from backup. You control that system setting in Android. Locally stored data remains on your device until you delete it, empty Trash, erase all data, or uninstall the app.</p>
 
       <h3>6. Sharing and service providers</h3>
-      <p>We do not sell your task data. Google AdMob and Google Play services process the advertising information described above as independent third parties. If you use the optional AI features, the provider you configure receives the task text, prompt, task context and, when using the assistant, recent conversation history needed for that request. If you use voice input, your device's speech-recognition service may process the audio; the app receives only the recognized text. Other than these service providers, we do not share task data with third parties.</p>
+      <p>We do not sell your task data. Google AdMob and Google Play services process the advertising information described above as independent third parties. If you use the optional AI features, the provider you configure receives the task text, schedule text, prompt, task context, images you chose, and, when using the assistant, recent conversation history needed for that request. If you use voice input, your device's speech-recognition service may process the audio; the app receives only the recognized text. Other than these service providers, we do not share task data with third parties.</p>
 
       <h3>7. Your choices and rights</h3>
       <p>You can edit or delete tasks, restore or permanently erase items in Trash, export your data, remove your AI key, erase all local data, and change ad consent choices in the app. You can also reset or delete your Android advertising ID in your device settings. Depending on your location, you may have additional rights under laws such as the GDPR or CCPA; contact us using the developer email shown on the Google Play listing and we will help with requests concerning data we control.</p>
@@ -103,12 +104,13 @@
       <p>Google 依据其<a href="https://policies.google.com/privacy">隐私权政策</a>处理这些信息。在法律要求的情况下，应用会通过 Google 的 User Messaging Platform（UMP）征求您的同意后再请求广告。您可以在应用的<strong>“设置与隐私 → 广告隐私设置”</strong>以及设备广告设置中查看或更改广告选择。即使您不同意，也可以继续使用 TadaTask；应用只会请求符合您选择范围的广告。</p>
 
       <h3>3. 可选的 AI 功能</h3>
-      <p>您可以自行填写 API 密钥，以使用 AI 报告摘要或任务助手。密钥通过 Android Keystore（AES-256-GCM）加密后仅保存在本机，并且不会进入应用备份。当您主动使用 AI 功能时，相关任务文本、提示词、任务上下文，以及使用助手时的近期对话历史会使用您填写的密钥，从您的设备通过 HTTPS 直接发送到您配置的公开接口。我们不运营该接口，也不会收到您的任务文本、提示词、对话历史或密钥。该请求适用您所选服务商的隐私政策。您可以随时在设置中清除密钥。</p>
+      <p>您可以自行填写 API 密钥，以使用 AI 报告摘要、任务助手或 AI 日程识别。密钥通过 Android Keystore（AES-256-GCM）加密后仅保存在本机，并且不会进入应用备份。当您主动使用 AI 功能时，相关任务文本、日程文本、提示词、任务上下文，以及使用助手时的近期对话历史会使用您填写的密钥，从您的设备通过 HTTPS 直接发送到您配置的公开接口。如果您为 AI 日程识别选择相机照片或相册图片，该图片会被读入内存并发送到您配置的服务商进行识别；TadaTask 不保存该图片。首次发送图片时，应用会先征求您的确认。我们不运营该接口，也不会收到您的任务文本、日程内容、图片、提示词、对话历史或密钥。该请求适用您所选服务商的隐私政策。您可以随时在设置中清除密钥。</p>
 
       <h3>4. 权限</h3>
       <ul>
         <li><strong>通知和提醒：</strong>可选，用于任务提醒以及每日/每周摘要。</li>
         <li><strong>麦克风：</strong>可选，仅在您选择语音输入时使用。语音输入由设备的系统语音识别服务处理；根据设备和识别服务不同，音频可能在本机处理或发送给该服务。TadaTask 只接收转写后的文本，不保存原始录音。</li>
+        <li><strong>照片和图片：</strong>可选，仅在您为 AI 日程识别选择系统相机或系统图片选择器时使用。TadaTask 不申请相机或广泛的存储权限；所选图片在内存中处理并发送到您配置的 AI 服务商，TadaTask 不保存图片。</li>
         <li><strong>网络与网络状态：</strong>用于 Google AdMob 和可选的 AI 请求。</li>
         <li><strong>广告 ID：</strong>由 Google AdMob 按上述方式使用。</li>
       </ul>
@@ -118,7 +120,7 @@
       <p>您可以通过 Android 系统文件选择器导入/导出 JSON/CSV 备份。如果启用了 Android 系统备份，任务与助手数据库、AI 报告日志等部分应用数据可能包含在设备或 Google 账号备份中；本应用的 API 密钥及偏好设置存储已明确排除在备份之外。系统备份由您在 Android 设置中控制。本地保存的数据会一直保留在设备上，直到您删除数据、清空回收站、抹除全部数据或卸载应用。</p>
 
       <h3>6. 共享与服务商</h3>
-      <p>我们不会出售您的任务数据。Google AdMob 和 Google Play 服务作为独立第三方处理上述广告信息。如果您启用可选的 AI 功能，您配置的服务商将收到本次请求所需的任务文本、提示词、任务上下文，以及使用助手时的近期对话历史。如果您使用语音输入，设备的语音识别服务可能处理音频；应用只接收识别后的文本。除这些服务商外，我们不会把任务数据共享给其他方。</p>
+      <p>我们不会出售您的任务数据。Google AdMob 和 Google Play 服务作为独立第三方处理上述广告信息。如果您启用可选的 AI 功能，您配置的服务商将收到本次请求所需的任务文本、日程文本、提示词、任务上下文、您选择的图片，以及使用助手时的近期对话历史。如果您使用语音输入，设备的语音识别服务可能处理音频；应用只接收识别后的文本。除这些服务商外，我们不会把任务数据共享给其他方。</p>
 
       <h3>7. 您的选择与权利</h3>
       <p>您可以编辑或删除任务、恢复或永久删除回收站中的项目、导出数据、移除 AI 密钥、抹除全部本地数据，并在应用中更改广告同意选择。您也可以在设备设置中重置或删除 Android 广告 ID。根据您所在地区的法律（例如 GDPR 或 CCPA），您可能享有其他权利；如需就我们控制的数据提出请求，请通过 Google Play 商店页面展示的开发者邮箱联系我们。</p>
